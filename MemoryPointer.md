@@ -85,5 +85,5 @@ val result3 = memoryF.read(3, 6)
 ## Deallocation
 When memory is no longer needed, call the `dealloc()` method.
 ```kotlin
-myMemory.dealloc()
+memoryF.dealloc()
 ```
