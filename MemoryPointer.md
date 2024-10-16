@@ -28,7 +28,7 @@ val memoryF = context.wrapFloats(arrayF)
 
 // Int
 val arrayI = intArrayOf(1, 2, 3, 4, 5)
-val memoryI = context.wrapInts(arrayI )
+val memoryI = context.wrapInts(arrayI)
 
 // Byte
 val arrayB = byteArrayOf(1, 2, 3, 4, 5)
