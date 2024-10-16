@@ -1,4 +1,3 @@
-# MemoryPointer
 MemoryPointer contains a reference to the allocated memory in context. Memory can be allocated on the GPU, so it should not be accessed often.
 
 Due to some platform limitations, only the following data types are supported:
