@@ -1,5 +1,3 @@
 Welcome to the gpgpu-kt wiki!
 
-- Device and context
-- Compiling the program
-- Syntax
+> See table of contents on the right
