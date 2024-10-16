@@ -37,7 +37,7 @@ val memoryB = context.wrapBytes(arrayB)
 
 A copy is created, so changes are not reflected in any arrays
 
-## Writing/updating
+## Writing
 Once a MemoryPointer has been created, you can update some of its data in any time. 
 
 The following fields are specified:
